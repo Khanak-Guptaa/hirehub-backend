@@ -11,7 +11,6 @@ HireHub Backend is a RESTful API for a job portal built using Node.js, Express.j
 
 The project allows students to browse and apply for jobs while employers can create job postings, manage applications, and update application statuses. It was built to learn backend development by implementing real-world features such as authentication, authorization, file uploads, pagination, and REST API design.
 
-**Project Status:** Backend complete. React frontend coming soon.
 
 ---
 
